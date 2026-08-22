@@ -43,6 +43,6 @@ vpc lb ec2 cloudfront
 
 # URL Ref. Doc
 - aws_provider  : (https://registry.terraform.io/providers/hashicorp/aws/latest/docs)
-- aws-subnet    : (https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/subnet)
+- aws_subnet    : (https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/subnet)
 - aws_vpc       : (https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/vpc)
 - aws_route     : (https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/route)
