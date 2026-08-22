@@ -1,3 +1,15 @@
+variable "region-terraform" {
+  description = "region"
+  type = string
+  default = "null"
+}
+
+variable "profile-terraform" {
+  description = "profile"
+  type = string
+  default = "null"
+}
+
 variable "ec2-name" {
   description = "ec2 name"
   type = list(string)
@@ -5,7 +17,13 @@ variable "ec2-name" {
 }
 
 variable "vpc-name" {
-  description = "VPN Name"
+  description = "VPC Name"
+  type = string
+  default = "null"
+}
+
+variable "vpc-cidr" {
+  description = "VPC CIDR"
   type = string
   default = "null"
 }
@@ -24,6 +42,12 @@ variable "igw-name" {
 
 variable "lb" {
   description = "Load Balance"
+  type = string
+  default = "null"
+}
+
+variable "route-cidr" {
+  description = "Route CIDR"
   type = string
   default = "null"
 }
