@@ -1,3 +1,6 @@
-resource "aws_vpc" "vpc" {
-  cidr_block = var.vpc-cidr
+module "vpc" {
+  source = "./modules/vpc"
+
+  name = var.vpc-name
+  cidr = var.vpc-cidr
 }

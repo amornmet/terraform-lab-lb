@@ -51,3 +51,9 @@ variable "route-cidr" {
   type = string
   default = "null"
 }
+
+variable "az" {
+  description = "Availability Zone"
+  type = list(string)
+  default = [ "null" ]
+}
